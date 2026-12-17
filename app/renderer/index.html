@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https: http:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>니모</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <button id="ws" class="ws"><span class="av">니</span><span>내 워크스페이스</span></button>
+    <input id="q" type="search" placeholder="검색  (Ctrl+K)" aria-label="검색">
+    <div class="sbtns">
+      <button id="newPage">＋ 새 페이지</button>
+      <button id="newDb">▦ 데이터베이스</button>
+      <button id="newDash">🪴 대시보드 홈</button>
+      <button id="openAi">✨ AI 도우미</button>
+      <button id="openLib">🗂 자료 라이브러리</button>
+    </div>
+    <div class="cap">페이지</div>
+    <div id="tree"></div>
+    <div class="sfoot"><button id="settings">⚙ 설정</button></div>
+  </aside>
+  <main id="main">
+    <header id="top"><button id="tgl" title="사이드바 (Ctrl+\)">☰</button><nav id="crumb"></nav></header>
+    <div id="scroll"><div id="page"></div></div>
+    <div id="aqua" aria-hidden="true"></div>
+  </main>
+  <aside id="rp" hidden></aside>
+</div>
+<div id="fmt" hidden>
+  <button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="underline"><u>U</u></button><button data-c="strikeThrough"><s>S</s></button><button data-c="code">&lt;/&gt;</button><button data-c="ai" title="AI 도우미">✨</button>
+</div>
+<div id="slash" hidden></div>
+<div id="toast"></div>
+<input type="file" id="fileIn" hidden>
+<script src="app.js"></script>
+</body>
+</html>
