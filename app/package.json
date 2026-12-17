@@ -1,0 +1,14 @@
+{
+  "name": "pagebook",
+  "productName": "니모",
+  "version": "1.0.0",
+  "description": "Notion처럼 쓰는 로컬 노트 앱 (Electron)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "33.2.0"
+  },
+  "license": "MIT"
+}
