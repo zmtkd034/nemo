@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+*.exe
+*.zip
+test-results/
+electron.png
+electron-results.json
+__pycache__/
